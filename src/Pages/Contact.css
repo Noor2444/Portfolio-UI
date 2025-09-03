@@ -1,0 +1,42 @@
+.contact-section {
+  background-color: #0f001c;
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+  font-family: 'Arial', sans-serif;
+}
+
+.contact-section h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.contact-section p {
+  font-size: 16px;
+  color: #ccc;
+  max-width: 600px;
+  margin: 0 auto 20px;
+}
+
+.email {
+  display: inline-block;
+  color: #fff;
+  font-size: 14px;
+  text-decoration: none;
+  margin-bottom: 20px;
+}
+
+.icons {
+  margin-top: 20px;
+}
+
+.icons a {
+  color: #fff;
+  font-size: 20px;
+  margin: 0 10px;
+  transition: color 0.3s ease;
+}
+
+.icons a:hover {
+  color: #999;
+}

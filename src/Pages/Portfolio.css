@@ -1,0 +1,75 @@
+.projects-section {
+  background: #0a0014;
+  padding: 80px 10%;
+  display: flex;
+  flex-direction: column;
+  gap: 100px;
+}
+
+.project-card {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  position: relative;
+}
+
+.project-card:nth-child(even) {
+  flex-direction: row-reverse;
+}
+
+.project-info {
+  flex: 1;
+  max-width: 500px;
+  color: #fff;
+}
+
+.project-info h4 {
+  font-size: 0.9rem;
+  color: #9d8cff;
+  letter-spacing: 1px;
+}
+
+.project-info h2 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin: 10px 0;
+  color: #fff;
+}
+
+.project-info p {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 20px;
+  border-radius: 12px;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+.project-image {
+  flex: 1;
+  position: relative;
+}
+
+.project-image img {
+  width: 100%;
+  max-width: 550px;
+  border-radius: 12px;
+  box-shadow: 0 0 40px rgba(157, 140, 255, 0.6);
+  transition: transform 0.3s ease;
+}
+
+.project-image img:hover {
+  transform: scale(1.05);
+}
+
+
+@media (max-width: 900px) {
+  .project-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .project-card:nth-child(even) {
+    flex-direction: column;
+  }
+}
+
